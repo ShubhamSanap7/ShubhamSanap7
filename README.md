@@ -1,55 +1,55 @@
 <div align="center">
 
-# Hey, I'm Shubham Sanap 👋
+# Hi, I'm Shubham Sanap 👋
 
-### Python developer building security tools, Discord automation, and creative web apps.
+### Building tools, experimenting with AI, and learning by creating.
 
 [![GitHub](https://img.shields.io/badge/GitHub-ShubhamSanap7-181717?style=for-the-badge&logo=github)](https://github.com/ShubhamSanap7)
-[![Profile views](https://komarev.com/ghpvc/?username=ShubhamSanap7&style=for-the-badge&color=D4AF37)](https://github.com/ShubhamSanap7)
 
 </div>
 
 ---
 
-## 🧭 What I build
+## 💻 About me
 
-- 🛡️ Defensive Windows utilities and security-focused tooling
-- 🤖 Discord bots and community automation
-- 🎨 Browser-based creative tools
-- 🐍 Practical Python projects with clean, useful workflows
+I'm a developer exploring Python, web development, AI, automation, and cybersecurity.
+
+I enjoy learning by building projects, solving problems, and turning ideas into working applications.
 
 ## 🚀 Featured projects
 
-| Project | What it does |
-| --- | --- |
-| [**TokenLatch**](https://github.com/ShubhamSanap7/TokenLatch) | Defensive Windows utility for reducing exposure of Discord/browser session storage and surfacing unexpected access. |
-| [**GIF Lab**](https://github.com/ShubhamSanap7/gif-lab) | Browser GIF studio with search, captions, motion controls, filters, and a handcrafted GIF89a encoder. |
-| [**WeVibe**](https://github.com/ShubhamSanap7/WeVibe) | Discord community bot with tech/AI feeds, polls, rankings, and collaborative one-word storytelling. |
-| [**Mimi**](https://github.com/ShubhamSanap7/Mimi) | Discord AI chatbot with SQLite memory, provider fallback, moderation-safe controls, vision/search options, and diagnostics. |
+- [**TokenLatch**](https://github.com/ShubhamSanap7/TokenLatch) — Defensive Windows security utility.
+- [**GIF Lab**](https://github.com/ShubhamSanap7/gif-lab) — Browser-based GIF creation and editing tool.
+- [**WeVibe**](https://github.com/ShubhamSanap7/WeVibe) — Discord bot for community interaction and server experiences.
+- [**Mimi**](https://github.com/ShubhamSanap7/Mimi) — AI-powered Discord chatbot with conversational and memory features.
 
-## 🧰 Tech I use
+## 🛠️ Technologies & interests
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,git,github,discord&theme=dark" alt="Python, JavaScript, HTML, CSS, Git, GitHub, Discord" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,c,git,github,vscode&theme=dark" alt="Python, JavaScript, HTML, CSS, C, Git, GitHub, and VS Code" />
 </p>
 
-## 📊 GitHub at a glance
+- Web development
+- Discord bots and automation
+- AI integrations
+- Cybersecurity and system security
+- Game development
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ShubhamSanap7&show_icons=true&hide_border=true&theme=transparent&title_color=D4AF37&icon_color=D4AF37&text_color=9CA3AF" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamSanap7&layout=compact&hide_border=true&theme=transparent&title_color=D4AF37&text_color=9CA3AF" height="165" alt="Top languages" />
-</p>
+## 🌱 Currently exploring
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ShubhamSanap7&theme=dark&hide_border=true&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37" alt="GitHub contribution streak" />
-</p>
+- Programming fundamentals and software development
+- Cybersecurity and system security
+- AI integrations and automation
+- Game development
 
-## 🎯 Current focus
+## 📫 Find me
 
-Building useful software, improving reliability, and learning in public.
+- GitHub: [@ShubhamSanap7](https://github.com/ShubhamSanap7)
+
+---
 
 <div align="center">
 
-### Always building ✌
+*Learning, building, and improving — one project at a time.*
 
 </div>
