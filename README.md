@@ -22,6 +22,7 @@ I enjoy learning by building projects, solving problems, and turning ideas into 
 - [**GIF Lab**](https://github.com/ShubhamSanap7/gif-lab) — Browser-based GIF creation and editing tool.
 - [**WeVibe**](https://github.com/ShubhamSanap7/WeVibe) — Discord bot for community interaction and server experiences.
 - [**Mimi**](https://github.com/ShubhamSanap7/Mimi) — AI-powered Discord chatbot with conversational and memory features.
+- [**FY-BCA-Office-Administration**](https://github.com/ShubhamSanap7/FY-BCA-Office-Administration) — Interactive syllabus guide and exam-prep tools for BCA First Year Office Administration.
 
 ## 🛠️ Technologies & interests
 
@@ -45,6 +46,7 @@ I enjoy learning by building projects, solving problems, and turning ideas into 
 ## 📫 Find me
 
 - GitHub: [@ShubhamSanap7](https://github.com/ShubhamSanap7)
+- Instagram: [@shubham_sanap.7](https://www.instagram.com/shubham_sanap.7/)
 
 ---
 
